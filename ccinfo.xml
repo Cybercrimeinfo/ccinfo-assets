@@ -5,8 +5,14 @@
 <link>https://www.ccinfo.nl/</link>
 <description>Het nieuwste cybercrimenieuws uit Nederland en Belgie van ccinfo.nl: artikelen, dagelijkse samenvattingen van rapporten en darkwebberichten.</description>
 <language>nl-NL</language>
-<lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0100</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0100</lastBuildDate>
 <atom:link href="https://cybercrimeinfo.github.io/ccinfo-assets/ccinfo.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>GLOBSEC over vitale infrastructuur, de dienst moet doordraaien als de verdediging faalt</title>
+<link>https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/rapporten#jw-element-621360053</link>
+<guid isPermaLink="true">https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/rapporten#jw-element-621360053</guid>
+<pubDate>Mon, 07 Dec 2026 00:00:00 +0100</pubDate>
+</item>
 <item>
 <title>S03E19: Hack bij leverancier, stadspas en cadeaukaart plat</title>
 <link>https://www.ccinfo.nl/journaal/3478212_s03e19-hack-bij-leverancier-stadspas-en-cadeaukaart-plat</link>
@@ -15,8 +21,8 @@
 </item>
 <item>
 <title>OECD over AI incidenten in de media, fraude krijgt minder aandacht dan het verdient</title>
-<link>https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/rapporten#jw-element-621360053</link>
-<guid isPermaLink="true">https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/rapporten#jw-element-621360053</guid>
+<link>https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/rapporten#jw-element-841930968</link>
+<guid isPermaLink="true">https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/rapporten#jw-element-841930968</guid>
 <pubDate>Fri, 04 Dec 2026 00:00:00 +0100</pubDate>
 </item>
 <item>
@@ -90,18 +96,6 @@
 <link>https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/rapporten#jw-element-835045691</link>
 <guid isPermaLink="true">https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/rapporten#jw-element-835045691</guid>
 <pubDate>Wed, 25 Nov 2026 00:00:00 +0100</pubDate>
-</item>
-<item>
-<title>Van scherm naar schap, wanneer een cyberaanval fysiek wordt</title>
-<link>https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/rapporten#jw-element-834369421</link>
-<guid isPermaLink="true">https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/rapporten#jw-element-834369421</guid>
-<pubDate>Tue, 24 Nov 2026 00:00:00 +0100</pubDate>
-</item>
-<item>
-<title>Voor clout en cash, hoe TikTok jongeren naar criminele content leidt</title>
-<link>https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/rapporten#jw-element-833696947</link>
-<guid isPermaLink="true">https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/rapporten#jw-element-833696947</guid>
-<pubDate>Tue, 24 Nov 2026 00:00:00 +0100</pubDate>
 </item>
 </channel>
 </rss>
