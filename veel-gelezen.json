@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "bijgewerkt": "2026-11-30",
- "periode": "2026-10-30 t/m 2026-11-27",
+ "bijgewerkt": "2026-12-08",
+ "periode": "2026-11-07 t/m 2026-12-05",
  "uitleg": [
   {
    "url": "https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/cybercrime/sextortion/2587825_de-donkere-kant-van-ai-hoe-nudify-apps-de-grenzen-van-privacy-en-veiligheid-overschrijden",
@@ -10,16 +10,16 @@
    "alt": "Vrouw met smartphone, beeld bij het artikel over nudify apps"
   },
   {
-   "url": "https://www.ccinfo.nl/menu-hulpmiddelen-kwetsbaarheden/tips/2209906_vraag-van-de-week-moet-ik-mijn-geld-van-de-bank-halen-vanwege-geopolitieke-dreigingen-en-cyberrisico-s",
-   "titel": "Moet ik mijn spaargeld van de bank halen? Bankbeveiliging uitgelegd",
-   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/question-of-the-week-should-i-take-my-money-out-of-the-bank-because-of-geopolitical-threats-and-cyber-risks-high.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
-   "alt": "Moet ik mijn spaargeld van de bank halen? Bankbeveiliging uitgelegd"
-  },
-  {
    "url": "https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/cybercrime/hacking",
    "titel": "Hacking 2026: uitleg, soorten aanvallen en bescherming",
    "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/si48s8/DOWNLOAD-FILE-CYBERCRIMEINFONL-11.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
    "alt": "Hacking 2026: uitleg, soorten aanvallen en bescherming"
+  },
+  {
+   "url": "https://www.ccinfo.nl/menu-hulpmiddelen-kwetsbaarheden/tips/2209906_vraag-van-de-week-moet-ik-mijn-geld-van-de-bank-halen-vanwege-geopolitieke-dreigingen-en-cyberrisico-s",
+   "titel": "Moet ik mijn spaargeld van de bank halen? Bankbeveiliging uitgelegd",
+   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/question-of-the-week-should-i-take-my-money-out-of-the-bank-because-of-geopolitical-threats-and-cyber-risks-high.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
+   "alt": "Moet ik mijn spaargeld van de bank halen? Bankbeveiliging uitgelegd"
   },
   {
    "url": "https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/cybercrime/dating-fraude/821901_hoe-herken-je-nep-advertenties-op-websites-waar-sekswerkers-kunnen-adverteren",
@@ -30,18 +30,11 @@
  ],
  "artikelen": [
   {
-   "url": "https://www.ccinfo.nl/menu-nieuws-trends/darkweb/2417067_red-rooms-op-het-darkweb-feit-of-fantasie",
-   "titel": "Red rooms op het darkweb, feit of fantasie?",
-   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/red-rooms-on-the-darkweb-fact-or-fantasy-high.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
-   "alt": "Red rooms op het darkweb, feit of fantasie?",
-   "datum": "29 mrt 2025"
-  },
-  {
-   "url": "https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/cybercrime/sexting/369932_seks-naaktfoto-s-en-misbruik-zijn-big-business-op-snapchat",
-   "titel": "Sextortion op Snapchat, hoe naaktbeelden worden misbruikt",
-   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/dezmxg/Seksnaaktfotosenmisbruikzijn22bigbusiness22opSnapchat.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
-   "alt": "Seks, naaktfoto's (en misbruik) zijn \"big business\" op Snapchat",
-   "datum": "10 nov 2019"
+   "url": "https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/cybercrime/hacking/1436960_de-dunne-lijn-tussen-cybercriminaliteit-en-ethisch-hacken-de-15-soorten-hackers-die-je-moet-kennen",
+   "titel": "De dunne lijn tussen cybercriminaliteit en ethisch hacken: de 15 soorten hackers die je moet kennen",
+   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/ik4fr0/donderdagwk-33-2023.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
+   "alt": "De dunne lijn tussen cybercriminaliteit en ethisch hacken: de 15 soorten hackers die je moet kennen",
+   "datum": "17 aug 2023"
   },
   {
    "url": "https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/cybercrime/deep-fake/nieuws-deep-fake/523657_nieuwe-evolutie-ontdekt-op-het-beruchte-deepnude",
@@ -51,39 +44,18 @@
    "datum": "22 okt 2020"
   },
   {
-   "url": "https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/cybercrime/hacking/1436960_de-dunne-lijn-tussen-cybercriminaliteit-en-ethisch-hacken-de-15-soorten-hackers-die-je-moet-kennen",
-   "titel": "De dunne lijn tussen cybercriminaliteit en ethisch hacken: de 15 soorten hackers die je moet kennen",
-   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/ik4fr0/donderdagwk-33-2023.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
-   "alt": "De dunne lijn tussen cybercriminaliteit en ethisch hacken: de 15 soorten hackers die je moet kennen",
-   "datum": "17 aug 2023"
+   "url": "https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/cybercrime/sexting/369932_seks-naaktfoto-s-en-misbruik-zijn-big-business-op-snapchat",
+   "titel": "Sextortion op Snapchat, hoe naaktbeelden worden misbruikt",
+   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/dezmxg/Seksnaaktfotosenmisbruikzijn22bigbusiness22opSnapchat.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
+   "alt": "Seks, naaktfoto's (en misbruik) zijn \"big business\" op Snapchat",
+   "datum": "10 nov 2019"
   },
   {
-   "url": "https://www.ccinfo.nl/menu-hulpmiddelen-kwetsbaarheden/tips/1909679_vraag-van-de-week-ik-ga-naar-china-en-reis-voor-zaken-wat-kan-ik-het-beste-doen",
-   "titel": "Op zakenreis naar China? Zo bescherm je je digitale veiligheid",
-   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/vrijdag-wk-26-2024-high.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
-   "alt": "Op zakenreis naar China? Zo bescherm je je digitale veiligheid",
-   "datum": "28 jun 2024"
-  },
-  {
-   "url": "https://www.ccinfo.nl/menu-nieuws-trends/darkweb/2616841_het-duistere-einde-van-abacus-market-exit-scam-op-het-darkweb-onthuld",
-   "titel": "Abacus Market, de exit scam die het darkweb schokte",
-   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/het-duistere-einde-van-abacus-market-exit-scam-op-het-darkweb-onthuld-high.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
-   "alt": "Abacus Market, de exit scam die het darkweb schokte",
-   "datum": "19 jul 2025"
-  },
-  {
-   "url": "https://www.ccinfo.nl/menu-nieuws-trends/darkweb/516321_levend-of-dood-hoeveel-ben-je-waard-op-het-darkweb",
-   "titel": "Hoeveel ben jij waard op het darkweb? De prijslijst",
-   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/evazr1/Cybercrime-328-CCINL.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
-   "alt": "Levend of dood, hoeveel ben je waard op het darkweb",
-   "datum": "10 okt 2020"
-  },
-  {
-   "url": "https://www.ccinfo.nl/menu-nieuws-trends/darkweb/3434425_drugsgeld-en-een-misbruikforum-het-verhaal-van-virtualine",
-   "titel": "Drugsgeld en een misbruikforum, het verhaal van Virtualine",
-   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/darkweb-02-11-2026-thumbnail-high.png?enable-io=true&enable=upscale&fit=bounds&width=400",
-   "alt": "Drugsgeld en een misbruikforum, het verhaal van Virtualine",
-   "datum": "2 nov 2026"
+   "url": "https://www.ccinfo.nl/menu-nieuws-trends/darkweb/2417067_red-rooms-op-het-darkweb-feit-of-fantasie",
+   "titel": "Red rooms op het darkweb, feit of fantasie?",
+   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/red-rooms-on-the-darkweb-fact-or-fantasy-high.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
+   "alt": "Red rooms op het darkweb, feit of fantasie?",
+   "datum": "29 mrt 2025"
   },
   {
    "url": "https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/cybercrime/identiteitsfraude/nieuws-identiteitsfraude/370752_valse-rijbewijzen-eenvoudig-te-koop-via-poolse-website",
@@ -93,11 +65,32 @@
    "datum": "25 jun 2018"
   },
   {
-   "url": "https://www.ccinfo.nl/menu-hulpmiddelen-kwetsbaarheden/tips/3027041_gehackt-bij-odido-wat-criminelen-nu-over-jou-weten",
-   "titel": "ShinyHunters Odido lek, 21 miljoen records gestolen",
-   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/gehackt-bij-odido-wat-criminelen-nu-over-jou-weten-high.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
-   "alt": "ShinyHunters Odido lek, 21 miljoen records gestolen",
-   "datum": "24 feb 2026"
+   "url": "https://www.ccinfo.nl/journaal/3478212_s03e19-hack-bij-leverancier-stadspas-en-cadeaukaart-plat",
+   "titel": "Hack bij leverancier, stadspas en cadeaukaart plat",
+   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/s03e19-thumbnail-liggend-high.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
+   "alt": "Hack bij leverancier, stadspas en cadeaukaart plat",
+   "datum": "4 dec 2026"
+  },
+  {
+   "url": "https://www.ccinfo.nl/menu-nieuws-trends/darkweb/516321_levend-of-dood-hoeveel-ben-je-waard-op-het-darkweb",
+   "titel": "Hoeveel ben jij waard op het darkweb? De prijslijst",
+   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/evazr1/Cybercrime-328-CCINL.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
+   "alt": "Levend of dood, hoeveel ben je waard op het darkweb",
+   "datum": "10 okt 2020"
+  },
+  {
+   "url": "https://www.ccinfo.nl/menu-hulpmiddelen-kwetsbaarheden/tips/1813047_vraag-van-de-week-moet-ik-filevault-activeren-op-mijn-mac-voor-betere-beveiliging",
+   "titel": "FileVault op Mac activeren, is het de moeite waard?",
+   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/vrijdag-wk-19-2024-high.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
+   "alt": "FileVault op Mac activeren, is het de moeite waard?",
+   "datum": "10 mei 2024"
+  },
+  {
+   "url": "https://www.ccinfo.nl/menu-nieuws-trends/darkweb/3448880_markt-dicht-jacht-open-354-darkwebaanhoudingen",
+   "titel": "Markt dicht, jacht open, 354 darkwebaanhoudingen",
+   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/opsporing-12-11-2026-thumbnail-high.png?enable-io=true&enable=upscale&fit=bounds&width=400",
+   "alt": "Markt dicht, jacht open, 354 darkwebaanhoudingen",
+   "datum": "14 nov 2026"
   },
   {
    "url": "https://www.ccinfo.nl/menu-nieuws-trends/darkweb/368026_in-17-min-een-wapen",
@@ -107,11 +100,18 @@
    "datum": "3 nov 2019"
   },
   {
-   "url": "https://www.ccinfo.nl/menu-hulpmiddelen-kwetsbaarheden/tips/1813047_vraag-van-de-week-moet-ik-filevault-activeren-op-mijn-mac-voor-betere-beveiliging",
-   "titel": "FileVault op Mac activeren, is het de moeite waard?",
-   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/vrijdag-wk-19-2024-high.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
-   "alt": "FileVault op Mac activeren, is het de moeite waard?",
-   "datum": "10 mei 2024"
+   "url": "https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/cybercrime/digitale-fraude-algemeen/357572_concertgangers-opgelicht-met-nepmails-ticketswap",
+   "titel": "Oplichting via Ticketswap, zo herken je nepmails en fraude",
+   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/ax2228/Concertgangers-opgelicht-met-nepmails-Ticketswap.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
+   "alt": "Concertgangers opgelicht met nepmails Ticketswap",
+   "datum": "23 sep 2019"
+  },
+  {
+   "url": "https://www.ccinfo.nl/menu-nieuws-trends/darkweb/553438_wat-is-de-huidige-prijs-van-aangeboden-data-op-het-darkweb",
+   "titel": "Wat is de huidige prijs van aangeboden data op het Darkweb",
+   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/b1l1mz/Cybercrime-387-CCINL.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
+   "alt": "Wat is de huidige prijs van aangeboden data op het Darkweb",
+   "datum": "5 dec 2020"
   }
  ]
 }
