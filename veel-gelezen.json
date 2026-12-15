@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "bijgewerkt": "2026-12-08",
- "periode": "2026-11-07 t/m 2026-12-05",
+ "bijgewerkt": "2026-12-15",
+ "periode": "2026-11-14 t/m 2026-12-12",
  "uitleg": [
   {
    "url": "https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/cybercrime/sextortion/2587825_de-donkere-kant-van-ai-hoe-nudify-apps-de-grenzen-van-privacy-en-veiligheid-overschrijden",
@@ -16,32 +16,25 @@
    "alt": "Hacking 2026: uitleg, soorten aanvallen en bescherming"
   },
   {
-   "url": "https://www.ccinfo.nl/menu-hulpmiddelen-kwetsbaarheden/tips/2209906_vraag-van-de-week-moet-ik-mijn-geld-van-de-bank-halen-vanwege-geopolitieke-dreigingen-en-cyberrisico-s",
-   "titel": "Moet ik mijn spaargeld van de bank halen? Bankbeveiliging uitgelegd",
-   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/question-of-the-week-should-i-take-my-money-out-of-the-bank-because-of-geopolitical-threats-and-cyber-risks-high.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
-   "alt": "Moet ik mijn spaargeld van de bank halen? Bankbeveiliging uitgelegd"
-  },
-  {
    "url": "https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/cybercrime/dating-fraude/821901_hoe-herken-je-nep-advertenties-op-websites-waar-sekswerkers-kunnen-adverteren",
    "titel": "Nep advertenties op sekswerk websites, zo herken je oplichting",
    "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/l8g032/cybercrime-22-01-20-0700-ccinl.png?enable-io=true&enable=upscale&fit=bounds&width=400",
    "alt": "Nep advertenties op sekswerk websites, zo herken je oplichting"
+  },
+  {
+   "url": "https://www.ccinfo.nl/journaal/3478212_s03e19-hack-bij-leverancier-stadspas-en-cadeaukaart-plat",
+   "titel": "Hack bij leverancier, stadspas en cadeaukaart plat",
+   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/s03e19-thumbnail-liggend-high.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
+   "alt": "Hack bij leverancier, stadspas en cadeaukaart plat"
   }
  ],
  "artikelen": [
   {
-   "url": "https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/cybercrime/hacking/1436960_de-dunne-lijn-tussen-cybercriminaliteit-en-ethisch-hacken-de-15-soorten-hackers-die-je-moet-kennen",
-   "titel": "De dunne lijn tussen cybercriminaliteit en ethisch hacken: de 15 soorten hackers die je moet kennen",
-   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/ik4fr0/donderdagwk-33-2023.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
-   "alt": "De dunne lijn tussen cybercriminaliteit en ethisch hacken: de 15 soorten hackers die je moet kennen",
-   "datum": "17 aug 2023"
-  },
-  {
-   "url": "https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/cybercrime/deep-fake/nieuws-deep-fake/523657_nieuwe-evolutie-ontdekt-op-het-beruchte-deepnude",
-   "titel": "Deepnude en deepfake naaktbeelden, aanpak in 2026",
-   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/9rgbwc/Cybercrime-341-CCINL.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
-   "alt": "Nieuwe evolutie ontdekt op het beruchte 'DeepNude'",
-   "datum": "22 okt 2020"
+   "url": "https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/cybercrime/identiteitsfraude/nieuws-identiteitsfraude/370752_valse-rijbewijzen-eenvoudig-te-koop-via-poolse-website",
+   "titel": "Valse rijbewijzen eenvoudig te koop via Poolse website",
+   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/z1lctn/ValserijbewijzeneenvoudigtekoopviaPoolsewebsite.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
+   "alt": "Valse rijbewijzen eenvoudig te koop via Poolse website",
+   "datum": "25 jun 2018"
   },
   {
    "url": "https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/cybercrime/sexting/369932_seks-naaktfoto-s-en-misbruik-zijn-big-business-op-snapchat",
@@ -51,39 +44,25 @@
    "datum": "10 nov 2019"
   },
   {
-   "url": "https://www.ccinfo.nl/menu-nieuws-trends/darkweb/2417067_red-rooms-op-het-darkweb-feit-of-fantasie",
-   "titel": "Red rooms op het darkweb, feit of fantasie?",
-   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/red-rooms-on-the-darkweb-fact-or-fantasy-high.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
-   "alt": "Red rooms op het darkweb, feit of fantasie?",
-   "datum": "29 mrt 2025"
+   "url": "https://www.ccinfo.nl/menu-hulpmiddelen-kwetsbaarheden/tips/2209906_vraag-van-de-week-moet-ik-mijn-geld-van-de-bank-halen-vanwege-geopolitieke-dreigingen-en-cyberrisico-s",
+   "titel": "Moet ik mijn spaargeld van de bank halen? Bankbeveiliging uitgelegd",
+   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/question-of-the-week-should-i-take-my-money-out-of-the-bank-because-of-geopolitical-threats-and-cyber-risks-high.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
+   "alt": "Moet ik mijn spaargeld van de bank halen? Bankbeveiliging uitgelegd",
+   "datum": "13 dec 2024"
   },
   {
-   "url": "https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/cybercrime/identiteitsfraude/nieuws-identiteitsfraude/370752_valse-rijbewijzen-eenvoudig-te-koop-via-poolse-website",
-   "titel": "Valse rijbewijzen eenvoudig te koop via Poolse website",
-   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/z1lctn/ValserijbewijzeneenvoudigtekoopviaPoolsewebsite.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
-   "alt": "Valse rijbewijzen eenvoudig te koop via Poolse website",
-   "datum": "25 jun 2018"
+   "url": "https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/cybercrime/deep-fake/nieuws-deep-fake/523657_nieuwe-evolutie-ontdekt-op-het-beruchte-deepnude",
+   "titel": "Deepnude en deepfake naaktbeelden, aanpak in 2026",
+   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/9rgbwc/Cybercrime-341-CCINL.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
+   "alt": "Nieuwe evolutie ontdekt op het beruchte 'DeepNude'",
+   "datum": "22 okt 2020"
   },
   {
-   "url": "https://www.ccinfo.nl/journaal/3478212_s03e19-hack-bij-leverancier-stadspas-en-cadeaukaart-plat",
-   "titel": "Hack bij leverancier, stadspas en cadeaukaart plat",
-   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/s03e19-thumbnail-liggend-high.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
-   "alt": "Hack bij leverancier, stadspas en cadeaukaart plat",
-   "datum": "4 dec 2026"
-  },
-  {
-   "url": "https://www.ccinfo.nl/menu-nieuws-trends/darkweb/516321_levend-of-dood-hoeveel-ben-je-waard-op-het-darkweb",
-   "titel": "Hoeveel ben jij waard op het darkweb? De prijslijst",
-   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/evazr1/Cybercrime-328-CCINL.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
-   "alt": "Levend of dood, hoeveel ben je waard op het darkweb",
-   "datum": "10 okt 2020"
-  },
-  {
-   "url": "https://www.ccinfo.nl/menu-hulpmiddelen-kwetsbaarheden/tips/1813047_vraag-van-de-week-moet-ik-filevault-activeren-op-mijn-mac-voor-betere-beveiliging",
-   "titel": "FileVault op Mac activeren, is het de moeite waard?",
-   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/vrijdag-wk-19-2024-high.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
-   "alt": "FileVault op Mac activeren, is het de moeite waard?",
-   "datum": "10 mei 2024"
+   "url": "https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/cybercrime/hacking/1436960_de-dunne-lijn-tussen-cybercriminaliteit-en-ethisch-hacken-de-15-soorten-hackers-die-je-moet-kennen",
+   "titel": "De dunne lijn tussen cybercriminaliteit en ethisch hacken: de 15 soorten hackers die je moet kennen",
+   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/ik4fr0/donderdagwk-33-2023.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
+   "alt": "De dunne lijn tussen cybercriminaliteit en ethisch hacken: de 15 soorten hackers die je moet kennen",
+   "datum": "17 aug 2023"
   },
   {
    "url": "https://www.ccinfo.nl/menu-nieuws-trends/darkweb/3448880_markt-dicht-jacht-open-354-darkwebaanhoudingen",
@@ -93,11 +72,39 @@
    "datum": "14 nov 2026"
   },
   {
-   "url": "https://www.ccinfo.nl/menu-nieuws-trends/darkweb/368026_in-17-min-een-wapen",
-   "titel": "In 17 minuten een wapen kopen op het darkweb, kan dat echt?",
-   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/rgn0cf/In17mineenwapen.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
-   "alt": "In 17 minuten een wapen kopen op het darkweb, kan dat echt?",
-   "datum": "3 nov 2019"
+   "url": "https://www.ccinfo.nl/menu-nieuws-trends/darkweb/2417067_red-rooms-op-het-darkweb-feit-of-fantasie",
+   "titel": "Red rooms op het darkweb, feit of fantasie?",
+   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/red-rooms-on-the-darkweb-fact-or-fantasy-high.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
+   "alt": "Red rooms op het darkweb, feit of fantasie?",
+   "datum": "29 mrt 2025"
+  },
+  {
+   "url": "https://www.ccinfo.nl/menu-nieuws-trends/darkweb/516321_levend-of-dood-hoeveel-ben-je-waard-op-het-darkweb",
+   "titel": "Hoeveel ben jij waard op het darkweb? De prijslijst",
+   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/evazr1/Cybercrime-328-CCINL.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
+   "alt": "Levend of dood, hoeveel ben je waard op het darkweb",
+   "datum": "10 okt 2020"
+  },
+  {
+   "url": "https://www.ccinfo.nl/bibliotheek/datalek-gegevensdiefstal/3475282_ketenlek-als-je-gegevens-lekken-bij-een-onbekend-bedrijf",
+   "titel": "Ketenlek, wat te doen bij een datalek via de leverancier",
+   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/ketenlekken-02-12-2026-thumbnail-high.png?enable-io=true&enable=upscale&fit=bounds&width=400",
+   "alt": "Ketenlek, wat te doen bij een datalek via de leverancier",
+   "datum": "2 dec 2026"
+  },
+  {
+   "url": "https://www.ccinfo.nl/journaal/3487397_s03e20-ga-uit-van-een-inbraak-na-lek-in-iis",
+   "titel": "Ga uit van een inbraak na lek in IIS, en weer datalekken",
+   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/s03e20-thumbnail-liggend-high.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
+   "alt": "Ga uit van een inbraak na lek in IIS, en weer datalekken",
+   "datum": "11 dec 2026"
+  },
+  {
+   "url": "https://www.ccinfo.nl/menu-hulpmiddelen-kwetsbaarheden/tips/1813047_vraag-van-de-week-moet-ik-filevault-activeren-op-mijn-mac-voor-betere-beveiliging",
+   "titel": "FileVault op Mac activeren, is het de moeite waard?",
+   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/vrijdag-wk-19-2024-high.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
+   "alt": "FileVault op Mac activeren, is het de moeite waard?",
+   "datum": "10 mei 2024"
   },
   {
    "url": "https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/cybercrime/digitale-fraude-algemeen/357572_concertgangers-opgelicht-met-nepmails-ticketswap",
@@ -105,13 +112,6 @@
    "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/ax2228/Concertgangers-opgelicht-met-nepmails-Ticketswap.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
    "alt": "Concertgangers opgelicht met nepmails Ticketswap",
    "datum": "23 sep 2019"
-  },
-  {
-   "url": "https://www.ccinfo.nl/menu-nieuws-trends/darkweb/553438_wat-is-de-huidige-prijs-van-aangeboden-data-op-het-darkweb",
-   "titel": "Wat is de huidige prijs van aangeboden data op het Darkweb",
-   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/b1l1mz/Cybercrime-387-CCINL.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
-   "alt": "Wat is de huidige prijs van aangeboden data op het Darkweb",
-   "datum": "5 dec 2020"
   }
  ]
 }
