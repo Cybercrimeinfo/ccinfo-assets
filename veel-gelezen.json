@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "bijgewerkt": "2026-12-15",
- "periode": "2026-11-14 t/m 2026-12-12",
+ "bijgewerkt": "2026-12-21",
+ "periode": "2026-11-20 t/m 2026-12-18",
  "uitleg": [
   {
    "url": "https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/cybercrime/hacking",
@@ -16,16 +16,16 @@
    "alt": "VPN Uitgelegd"
   },
   {
-   "url": "https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/cybercrime/malafide-websites",
-   "titel": "Malafide webshops herkennen, 10 signalen van een nepshop",
-   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/8z76ec/image-1199.png?enable-io=true&enable=upscale&fit=bounds&width=400",
-   "alt": "Malafide webshops herkennen, 10 signalen van een nepshop"
+   "url": "https://www.ccinfo.nl/bibliotheek/datalek-gegevensdiefstal/weekoverzicht-datalek-gegevensdiefstal",
+   "titel": "Weekoverzicht Datalekken",
+   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/Cybercrime-142-CCINL-1.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
+   "alt": "Weekoverzicht Datalekken"
   },
   {
-   "url": "https://www.ccinfo.nl/menu-hulpmiddelen-kwetsbaarheden/apple-id-gehackt",
-   "titel": "Apple ID gehackt? Zo krijg je je Apple account terug",
-   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/ccinfo-banner-standard-j3wn2d.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
-   "alt": "Apple ID gehackt? Zo krijg je je Apple account terug"
+   "url": "https://www.ccinfo.nl/bibliotheek/tor",
+   "titel": "Tor Browser uitgelegd, wat is Tor en hoe veilig is het?",
+   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/18kjmp/image-1588.png?enable-io=true&enable=upscale&fit=bounds&width=400",
+   "alt": "Tor"
   }
  ],
  "artikelen": [
@@ -44,32 +44,11 @@
    "datum": "11 dec 2026"
   },
   {
-   "url": "https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/cybercrime/malware/3452952_oudere-iphones-aangevallen-via-advertenties-wat-doe-je-nu",
-   "titel": "iPhone aangevallen via advertenties, wat moet je nu doen",
-   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/iphone-advertenties-coruna-17-11-2026-thumbnail-high.png?enable-io=true&enable=upscale&fit=bounds&width=400",
-   "alt": "iPhone aangevallen via advertenties, wat moet je nu doen",
-   "datum": "17 nov 2026"
-  },
-  {
    "url": "https://www.ccinfo.nl/journaal/3478212_s03e19-hack-bij-leverancier-stadspas-en-cadeaukaart-plat",
    "titel": "Hack bij leverancier, stadspas en cadeaukaart plat",
    "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/s03e19-thumbnail-liggend-high.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
    "alt": "Hack bij leverancier, stadspas en cadeaukaart plat",
    "datum": "4 dec 2026"
-  },
-  {
-   "url": "https://www.ccinfo.nl/menu-nieuws-trends/darkweb/3448880_markt-dicht-jacht-open-354-darkwebaanhoudingen",
-   "titel": "Markt dicht, jacht open, 354 darkwebaanhoudingen",
-   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/opsporing-12-11-2026-thumbnail-high.png?enable-io=true&enable=upscale&fit=bounds&width=400",
-   "alt": "Markt dicht, jacht open, 354 darkwebaanhoudingen",
-   "datum": "14 nov 2026"
-  },
-  {
-   "url": "https://www.ccinfo.nl/bibliotheek/ai/nieuws-ai/3451603_van-maanden-naar-uren-wat-ai-verandert-aan-cyberdreigingen",
-   "titel": "Van maanden naar uren, hoe AI cyberaanvallen versnelt",
-   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/ai-cyberdreigingen-risicovenster-16-11-2026-thumbnail-high.png?enable-io=true&enable=upscale&fit=bounds&width=400",
-   "alt": "Van maanden naar uren, hoe AI cyberaanvallen versnelt",
-   "datum": "16 nov 2026"
   },
   {
    "url": "https://www.ccinfo.nl/bibliotheek/datalek-gegevensdiefstal/3475282_ketenlek-als-je-gegevens-lekken-bij-een-onbekend-bedrijf",
@@ -86,11 +65,11 @@
    "datum": "24 nov 2026"
   },
   {
-   "url": "https://www.ccinfo.nl/journaal/3458085_s03e17-aanvalscode-via-advertenties-en-optimizely",
-   "titel": "Aanvalscode via advertenties en Optimizely",
-   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/s03e17-thumbnail-liggend-high.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
-   "alt": "Aanvalscode via advertenties en Optimizely",
-   "datum": "20 nov 2026"
+   "url": "https://www.ccinfo.nl/menu-nieuws-trends/darkweb/3448880_markt-dicht-jacht-open-354-darkwebaanhoudingen",
+   "titel": "Markt dicht, jacht open, 354 darkwebaanhoudingen",
+   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/opsporing-12-11-2026-thumbnail-high.png?enable-io=true&enable=upscale&fit=bounds&width=400",
+   "alt": "Markt dicht, jacht open, 354 darkwebaanhoudingen",
+   "datum": "14 nov 2026"
   },
   {
    "url": "https://www.ccinfo.nl/journaal/3468035_s03e18-ai-agenten-bij-vlaamse-gemeenten-en-het-divd",
@@ -100,11 +79,18 @@
    "datum": "27 nov 2026"
   },
   {
-   "url": "https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/cybercrime/malafide-websites/3466028_black-friday-zo-herken-je-een-nepwebshop-voor-je-betaalt",
-   "titel": "Veilig kopen op Black Friday, zo herken je een nepwebshop",
-   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/black-friday-veilig-kopen-26-11-2026-thumbnail-high.png?enable-io=true&enable=upscale&fit=bounds&width=400",
-   "alt": "Veilig kopen op Black Friday, zo herken je een nepwebshop",
-   "datum": "26 nov 2026"
+   "url": "https://www.ccinfo.nl/journaal/3458085_s03e17-aanvalscode-via-advertenties-en-optimizely",
+   "titel": "Aanvalscode via advertenties en Optimizely",
+   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/s03e17-thumbnail-liggend-high.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
+   "alt": "Aanvalscode via advertenties en Optimizely",
+   "datum": "20 nov 2026"
+  },
+  {
+   "url": "https://www.ccinfo.nl/bibliotheek/datalek-gegevensdiefstal/3495183_meer-dan-500-datalekken-in-een-week-wat-kun-je-zelf-doen",
+   "titel": "Meer dan 500 datalekken per week, wat kun je zelf doen?",
+   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/los107-20261217-thumbnail-liggend-high.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
+   "alt": "Meer dan 500 datalekken per week, wat kun je zelf doen?",
+   "datum": "17 dec 2026"
   },
   {
    "url": "https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/cybercrime/hacking/3484659_666-lekken-in-windows-10-gedicht-krijgt-jouw-pc-de-update",
@@ -112,6 +98,20 @@
    "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/windows10-esu-decemberpatches-09-12-2026-thumbnail-high.png?enable-io=true&enable=upscale&fit=bounds&width=400",
    "alt": "Windows 10 decemberupdate 2026, krijgt jouw pc hem nog?",
    "datum": "9 dec 2026"
+  },
+  {
+   "url": "https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/cybercrime/malafide-websites/3466028_black-friday-zo-herken-je-een-nepwebshop-voor-je-betaalt",
+   "titel": "Veilig kopen op Black Friday, zo herken je een nepwebshop",
+   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/black-friday-veilig-kopen-26-11-2026-thumbnail-high.png?enable-io=true&enable=upscale&fit=bounds&width=400",
+   "alt": "Veilig kopen op Black Friday, zo herken je een nepwebshop",
+   "datum": "26 nov 2026"
+  },
+  {
+   "url": "https://www.ccinfo.nl/bibliotheek/datalek-gegevensdiefstal/3493772_het-bericht-kent-je-echte-boeking-en-kan-toch-nep-zijn",
+   "titel": "Nepbericht van je hotel met je echte boeking, wat nu?",
+   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/nepbericht-echte-boeking-16-12-2026-thumbnail-liggend-high.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
+   "alt": "Nepbericht van je hotel met je echte boeking, wat nu?",
+   "datum": "16 dec 2026"
   }
  ]
 }
