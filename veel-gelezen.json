@@ -1,13 +1,19 @@
 {
  "schema": 1,
- "bijgewerkt": "2026-12-21",
- "periode": "2026-11-20 t/m 2026-12-18",
+ "bijgewerkt": "2026-12-28",
+ "periode": "2026-11-27 t/m 2026-12-25",
  "uitleg": [
   {
    "url": "https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/cybercrime/hacking",
    "titel": "Wat is hacking? Betekenis, soorten hackers en voorbeelden",
    "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/si48s8/DOWNLOAD-FILE-CYBERCRIMEINFONL-11.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
    "alt": "Wat is hacking? Betekenis, soorten hackers en voorbeelden"
+  },
+  {
+   "url": "https://www.ccinfo.nl/menu-hulpmiddelen-kwetsbaarheden/whatsapp-gehackt",
+   "titel": "WhatsApp gehackt wat nu? Zo krijg je je account terug",
+   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/ccinfo-banner-standard-j3wn2d.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
+   "alt": "WhatsApp gehackt wat nu? Zo krijg je je account terug"
   },
   {
    "url": "https://www.ccinfo.nl/bibliotheek/vpn",
@@ -20,12 +26,6 @@
    "titel": "Weekoverzicht Datalekken",
    "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/Cybercrime-142-CCINL-1.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
    "alt": "Weekoverzicht Datalekken"
-  },
-  {
-   "url": "https://www.ccinfo.nl/bibliotheek/tor",
-   "titel": "Tor Browser uitgelegd, wat is Tor en hoe veilig is het?",
-   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/18kjmp/image-1588.png?enable-io=true&enable=upscale&fit=bounds&width=400",
-   "alt": "Tor"
   }
  ],
  "artikelen": [
@@ -51,6 +51,13 @@
    "datum": "4 dec 2026"
   },
   {
+   "url": "https://www.ccinfo.nl/bibliotheek/datalek-gegevensdiefstal/3495183_meer-dan-500-datalekken-in-een-week-wat-kun-je-zelf-doen",
+   "titel": "Meer dan 500 datalekken per week, wat kun je zelf doen?",
+   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/los107-20261217-thumbnail-liggend-high.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
+   "alt": "Meer dan 500 datalekken per week, wat kun je zelf doen?",
+   "datum": "17 dec 2026"
+  },
+  {
    "url": "https://www.ccinfo.nl/bibliotheek/datalek-gegevensdiefstal/3475282_ketenlek-als-je-gegevens-lekken-bij-een-onbekend-bedrijf",
    "titel": "Ketenlek, wat te doen bij een datalek via de leverancier",
    "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/ketenlekken-02-12-2026-thumbnail-high.png?enable-io=true&enable=upscale&fit=bounds&width=400",
@@ -58,18 +65,25 @@
    "datum": "2 dec 2026"
   },
   {
-   "url": "https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/cybercrime/3463034_van-scherm-naar-schap-wanneer-een-cyberaanval-fysiek-wordt",
-   "titel": "Van scherm naar schap, dreigingsanalyse koelregelaars",
-   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/dreigingsanalyse-scherm-naar-schap-24-11-2026-thumbnail-high.png?enable-io=true&enable=upscale&fit=bounds&width=400",
-   "alt": "Van scherm naar schap, dreigingsanalyse koelregelaars",
-   "datum": "24 nov 2026"
+   "url": "https://www.ccinfo.nl/journaal/3496532_s03e21-akira-offline-en-de-hulp-bij-een-hack-raakt-op",
+   "titel": "Hoster van Akira offline, en de hulp bij een hack raakt op",
+   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/s03e21-thumbnail-liggend-high.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
+   "alt": "Hoster van Akira offline, en de hulp bij een hack raakt op",
+   "datum": "18 dec 2026"
   },
   {
-   "url": "https://www.ccinfo.nl/menu-nieuws-trends/darkweb/3448880_markt-dicht-jacht-open-354-darkwebaanhoudingen",
-   "titel": "Markt dicht, jacht open, 354 darkwebaanhoudingen",
-   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/opsporing-12-11-2026-thumbnail-high.png?enable-io=true&enable=upscale&fit=bounds&width=400",
-   "alt": "Markt dicht, jacht open, 354 darkwebaanhoudingen",
-   "datum": "14 nov 2026"
+   "url": "https://www.ccinfo.nl/bibliotheek/datalek-gegevensdiefstal/3493772_het-bericht-kent-je-echte-boeking-en-kan-toch-nep-zijn",
+   "titel": "Nepbericht van je hotel met je echte boeking, wat nu?",
+   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/nepbericht-echte-boeking-16-12-2026-thumbnail-liggend-high.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
+   "alt": "Nepbericht van je hotel met je echte boeking, wat nu?",
+   "datum": "16 dec 2026"
+  },
+  {
+   "url": "https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/cybercrime/3506706_betaalpas-tegen-je-telefoon-houden-hang-meteen-op",
+   "titel": "Betaalpas tegen je telefoon houden? Zo werkt de truc",
+   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/betaalpas-tegen-telefoon-27-12-2026-thumbnail-liggend-high.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
+   "alt": "Betaalpas tegen je telefoon houden? Zo werkt de truc",
+   "datum": "27 dec 2026"
   },
   {
    "url": "https://www.ccinfo.nl/journaal/3468035_s03e18-ai-agenten-bij-vlaamse-gemeenten-en-het-divd",
@@ -79,20 +93,6 @@
    "datum": "27 nov 2026"
   },
   {
-   "url": "https://www.ccinfo.nl/journaal/3458085_s03e17-aanvalscode-via-advertenties-en-optimizely",
-   "titel": "Aanvalscode via advertenties en Optimizely",
-   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/s03e17-thumbnail-liggend-high.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
-   "alt": "Aanvalscode via advertenties en Optimizely",
-   "datum": "20 nov 2026"
-  },
-  {
-   "url": "https://www.ccinfo.nl/bibliotheek/datalek-gegevensdiefstal/3495183_meer-dan-500-datalekken-in-een-week-wat-kun-je-zelf-doen",
-   "titel": "Meer dan 500 datalekken per week, wat kun je zelf doen?",
-   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/los107-20261217-thumbnail-liggend-high.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
-   "alt": "Meer dan 500 datalekken per week, wat kun je zelf doen?",
-   "datum": "17 dec 2026"
-  },
-  {
    "url": "https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/cybercrime/hacking/3484659_666-lekken-in-windows-10-gedicht-krijgt-jouw-pc-de-update",
    "titel": "Windows 10 decemberupdate 2026, krijgt jouw pc hem nog?",
    "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/windows10-esu-decemberpatches-09-12-2026-thumbnail-high.png?enable-io=true&enable=upscale&fit=bounds&width=400",
@@ -100,18 +100,18 @@
    "datum": "9 dec 2026"
   },
   {
-   "url": "https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/cybercrime/malafide-websites/3466028_black-friday-zo-herken-je-een-nepwebshop-voor-je-betaalt",
-   "titel": "Veilig kopen op Black Friday, zo herken je een nepwebshop",
-   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/black-friday-veilig-kopen-26-11-2026-thumbnail-high.png?enable-io=true&enable=upscale&fit=bounds&width=400",
-   "alt": "Veilig kopen op Black Friday, zo herken je een nepwebshop",
-   "datum": "26 nov 2026"
+   "url": "https://www.ccinfo.nl/menu-nieuws-trends/darkweb/3448880_markt-dicht-jacht-open-354-darkwebaanhoudingen",
+   "titel": "Markt dicht, jacht open, 354 darkwebaanhoudingen",
+   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/opsporing-12-11-2026-thumbnail-high.png?enable-io=true&enable=upscale&fit=bounds&width=400",
+   "alt": "Markt dicht, jacht open, 354 darkwebaanhoudingen",
+   "datum": "14 nov 2026"
   },
   {
-   "url": "https://www.ccinfo.nl/bibliotheek/datalek-gegevensdiefstal/3493772_het-bericht-kent-je-echte-boeking-en-kan-toch-nep-zijn",
-   "titel": "Nepbericht van je hotel met je echte boeking, wat nu?",
-   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/nepbericht-echte-boeking-16-12-2026-thumbnail-liggend-high.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
-   "alt": "Nepbericht van je hotel met je echte boeking, wat nu?",
-   "datum": "16 dec 2026"
+   "url": "https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/cybercrime/3505829_het-jaar-2026-in-cybercrime-en-wat-we-voor-2027-verwachten",
+   "titel": "Het jaar 2026 in cybercrime en wat we verwachten voor 2027",
+   "beeld": "https://primary.jwwb.nl/public/h/t/h/temp-ofinjmcgqxvqzvyrppbf/jaaroverzicht-2026-26-12-2026-thumbnail-liggend-high.jpg?enable-io=true&enable=upscale&fit=bounds&width=400",
+   "alt": "Het jaar 2026 in cybercrime en wat we verwachten voor 2027",
+   "datum": "26 dec 2026"
   }
  ]
 }
