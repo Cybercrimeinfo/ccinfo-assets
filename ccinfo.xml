@@ -5,12 +5,24 @@
 <link>https://www.ccinfo.nl/</link>
 <description>Het nieuwste cybercrimenieuws uit Nederland en Belgie van ccinfo.nl: artikelen, dagelijkse samenvattingen van rapporten en darkwebberichten.</description>
 <language>nl-NL</language>
-<lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0100</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 00:00:00 +0100</lastBuildDate>
 <atom:link href="https://cybercrimeinfo.github.io/ccinfo-assets/ccinfo.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>Zo verdedig je je tegen aanvallen door AI agenten, het conceptadvies van ENISA</title>
+<title>Verdachte gezocht na oplichting door nepagent in Deurne</title>
+<link>https://www.ccinfo.nl/menu-nieuws-trends/opsporing/gezochte-personen-cybercrime/3511773_verdachte-gezocht-na-oplichting-door-nepagent-in-deurne</link>
+<guid isPermaLink="true">https://www.ccinfo.nl/menu-nieuws-trends/opsporing/gezochte-personen-cybercrime/3511773_verdachte-gezocht-na-oplichting-door-nepagent-in-deurne</guid>
+<pubDate>Thu, 31 Dec 2026 00:00:00 +0100</pubDate>
+</item>
+<item>
+<title>Wie zag het eerst? Rootsec telt 146 cyberincidenten en datalekken in Nederland in 2026</title>
 <link>https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/rapporten#jw-element-621360053</link>
 <guid isPermaLink="true">https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/rapporten#jw-element-621360053</guid>
+<pubDate>Thu, 31 Dec 2026 00:00:00 +0100</pubDate>
+</item>
+<item>
+<title>Zo verdedig je je tegen aanvallen door AI agenten, het conceptadvies van ENISA</title>
+<link>https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/rapporten#jw-element-854473396</link>
+<guid isPermaLink="true">https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/rapporten#jw-element-854473396</guid>
 <pubDate>Wed, 30 Dec 2026 00:00:00 +0100</pubDate>
 </item>
 <item>
@@ -66,12 +78,6 @@
 <link>https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/rapporten#jw-element-851305570</link>
 <guid isPermaLink="true">https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/rapporten#jw-element-851305570</guid>
 <pubDate>Thu, 24 Dec 2026 00:00:00 +0100</pubDate>
-</item>
-<item>
-<title>Identiteitskaartgegevens gestolen bij Bpost, wat nu?</title>
-<link>https://www.ccinfo.nl/bibliotheek/datalek-gegevensdiefstal/3502353_identiteitskaartgegevens-gestolen-bij-bpost-wat-nu</link>
-<guid isPermaLink="true">https://www.ccinfo.nl/bibliotheek/datalek-gegevensdiefstal/3502353_identiteitskaartgegevens-gestolen-bij-bpost-wat-nu</guid>
-<pubDate>Wed, 23 Dec 2026 00:00:00 +0100</pubDate>
 </item>
 <item>
 <title>Group-IB legt zijn voorspellingen voor 2026 naast wat er werkelijk gebeurde</title>
