@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "servicedag": "2026-12-31",
- "vastgelegd_om": "2026-12-31T06:49:03Z",
- "label": "HOOG",
- "score": 95,
+ "servicedag": "2027-01-01",
+ "vastgelegd_om": "2027-01-01T06:50:45Z",
+ "label": "AANZIENLIJK",
+ "score": 83,
  "schaal": 100
 }
